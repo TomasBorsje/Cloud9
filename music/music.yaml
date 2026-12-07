@@ -199,11 +199,13 @@ spec:
               value: "/data/downloads/slskd"
             - name: SLSKD_SHARED_DIR
               value: "/data/music"
+            - name: SLSKD_SLSK_LISTEN_PORT
+              value: "30300"
           ports:
             - name: http
               containerPort: 5030
             - name: soulseek
-              containerPort: 50300
+              containerPort: 30300
           volumeMounts:
             - name: app
               mountPath: /app
@@ -233,6 +235,6 @@ spec:
       targetPort: 5030
       nodePort: 30030
     - name: soulseek
-      port: 50300
-      targetPort: 50300
+      port: 30300
+      targetPort: 30300
       nodePort: 30300
