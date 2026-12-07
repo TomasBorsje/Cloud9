@@ -201,6 +201,10 @@ spec:
               value: "/data/music"
             - name: SLSKD_SLSK_LISTEN_PORT
               value: "30300"
+            - name: SLSKD_UPLOAD_SLOTS
+              value: "3"
+            - name: SLSKD_UPLOAD_SPEED_LIMIT
+              value: "5120"
           ports:
             - name: http
               containerPort: 5030
