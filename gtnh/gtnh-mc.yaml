@@ -58,6 +58,8 @@ spec:
               value: 8G
             - name: USE_MEOWICE_FLAGS
               value: "true"
+            - name: JVM_DD_OPTS
+              value: "fml.queryResult=confirm"
             # Server Properties
             # https://docker-minecraft-server.readthedocs.io/en/latest/configuration/server-properties/
             - name: DIFFICULTY
