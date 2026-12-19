@@ -27,6 +27,7 @@ metadata:
 spec:
   replicas: 1
   revisionHistoryLimit: 3
+  terminationGracePeriodSeconds: 120
   selector:
     matchLabels:
       app: gtnh-minecraft
